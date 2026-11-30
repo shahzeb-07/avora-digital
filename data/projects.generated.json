@@ -27,7 +27,7 @@
     ],
     "highlights": [
       "Finance dashboard",
-      "20 free calculators",
+      "24 free calculators",
       "10 languages",
       "41 currencies"
     ],
@@ -37,7 +37,7 @@
       "challenge": "Small business owners see their sales, not their real profit. Courier charges, returns, payment fees, ads and tax eat the margin, and nobody adds them up.",
       "solution": "We built two layers. Free calculators answer one question each, in the visitor's language. The finance dashboard brings sales and costs together, so owners can see profit and loss, cash flow and profit by product, channel, city and courier, with alerts when something changes and planning tools to look ahead.",
       "features": [
-        "20 free financial calculators in 10 languages, including Urdu and Arabic (right to left)",
+        "24 free financial calculators in 10 languages, including Urdu and Arabic (right to left)",
         "A finance dashboard: profit and loss, cash flow, expense analysis, receivables, profit by product, channel, city and courier, and alerts",
         "Planning tools: a 3-scenario profit forecast, a 13-week cash forecast and budgets",
         "Import from Shopify or any CSV file, an Orders API for custom websites, Excel export and a live Google Sheets link",

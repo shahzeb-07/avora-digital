@@ -137,7 +137,7 @@ function markdown(src, base) {
 
   const isBlockStart = (l) =>
     /^#{2,4}\s/.test(l) || /^\s*[-*]\s+/.test(l) || /^\s*\d+[.)]\s+/.test(l) ||
-    /^>\s?/.test(l) || /^-{3,}\s*$/.test(l) || /^!\[/.test(l);
+    /^>\s?/.test(l) || /^-{3,}\s*$/.test(l) || /^!\[/.test(l) || /^\s*\|.*\|\s*$/.test(l);
 
   while (i < lines.length) {
     const line = lines[i];
@@ -169,6 +169,21 @@ function markdown(src, base) {
       const buf = [];
       while (i < lines.length && /^>\s?/.test(lines[i])) buf.push(lines[i++].replace(/^>\s?/, ""));
       html.push(`<blockquote><p>${inline(buf.join(" ").trim(), base)}</p></blockquote>`);
+      continue;
+    }
+
+    // Tables: | a | b |  then  |---|---|  then rows
+    if (/^\s*\|.*\|\s*$/.test(line) && i + 1 < lines.length && /^\s*\|?\s*:?-{3,}:?\s*(\|\s*:?-{3,}:?\s*)+\|?\s*$/.test(lines[i + 1])) {
+      const cells = (row) => row.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
+      const head = cells(line);
+      i += 2;
+      const rows = [];
+      while (i < lines.length && /^\s*\|.*\|\s*$/.test(lines[i])) rows.push(cells(lines[i++]));
+      html.push(
+        `<div class="post-table"><table><thead><tr>${head.map((h) => `<th scope="col">${inline(h, base)}</th>`).join("")}</tr></thead><tbody>${rows
+          .map((r) => `<tr>${head.map((_, k) => `<td>${inline(r[k] || "", base)}</td>`).join("")}</tr>`)
+          .join("")}</tbody></table></div>`
+      );
       continue;
     }
 
