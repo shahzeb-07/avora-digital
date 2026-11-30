@@ -7224,3 +7224,12 @@ body.menu-open .site-header { z-index: 100000; }
   .product-card { grid-template-columns: 1fr; }
   .product-card-body { padding: 28px 24px; }
 }
+
+
+/* Blog: tables */
+.post-prose .post-table { margin: 28px 0; overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--color-border); border-radius: 18px; }
+.post-prose table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; min-width: 560px; }
+.post-prose th, .post-prose td { padding: 12px 16px; text-align: left; border-bottom: 1px solid var(--color-border); vertical-align: top; }
+.post-prose th { color: var(--color-text); font-weight: 700; background: var(--color-surface); font-size: 14px; }
+.post-prose tbody tr:last-child td { border-bottom: 0; }
+.post-prose td:first-child { color: var(--color-text); font-weight: 600; white-space: nowrap; }

@@ -53,6 +53,10 @@ Normal paragraph. **Bold**, *italic*, [link](https://example.com)
 ![Image description](assets/blog/image.jpg)
 
 ---  (divider line)
+
+| Plan | Price |
+|---|---|
+| Basic | $29 |   (table)
 ```
 
 - Article ke andar `#` (single) heading na lagayein. Title khud H1 ban jata hai. `##` se shuru karein.
