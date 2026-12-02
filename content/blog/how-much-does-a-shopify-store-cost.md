@@ -147,7 +147,7 @@ This is where most small brands should start. Move to Grow when the lower card r
 - Apps for reviews and email marketing
 - Prices and shipping set up for each country you sell to
 
-At this stage, card fees, international card rates and duties start to matter more than the plan price.
+At this stage, card fees, international card rates and duties start to matter more than the plan price. Our guide to [selling internationally on Shopify](/blog/how-to-sell-internationally-on-shopify) walks through currencies, shipping and duties step by step.
 
 ## When to move up a plan
 
