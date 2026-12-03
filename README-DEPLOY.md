@@ -24,4 +24,4 @@ robots.txt  sitemap.xml  netlify.toml  _redirects
 
 ## WhatsApp
 
-WhatsApp buttons HTML mein comment kiye hue hain (`WHATSAPP DISABLED`). Activate karne ke liye us block ke upar wala `<!-- WHATSAPP DISABLED ...` aur neeche wala `-->` hata dein.
+WhatsApp buttons 3 Dec 2026 se live hain. Business number: +92 339 3737660 (`https://wa.me/923393737660`). Number badalna ho to poori site mein `923393737660` aur `+92 339 3737660` dono dhoond kar badlein (schema `telephone` bhi).
