@@ -6,7 +6,15 @@
     <atom:link href="https://avoradigital.online/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical guides on Shopify, custom websites, speed and conversion.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Ecommerce KPIs: the 8 numbers every Shopify store owner should check every week</title>
+      <link>https://avoradigital.online/blog/ecommerce-kpis-shopify-weekly</link>
+      <guid isPermaLink="true">https://avoradigital.online/blog/ecommerce-kpis-shopify-weekly</guid>
+      <pubDate>Fri, 04 Dec 2026 09:00:00 GMT</pubDate>
+      <category>Shopify</category>
+      <description>Eight Shopify KPIs worth 20 minutes every Monday: the formula for each, where to find it in Shopify, and one worked example that shows how a busy week can still lose money.</description>
+    </item>
     <item>
       <title>How to set up taxes on Shopify: VAT, GST and sales tax for the UK, EU, Canada, Australia and the UAE</title>
       <link>https://avoradigital.online/blog/shopify-vat-gst-sales-tax-setup</link>
