@@ -6,7 +6,15 @@
     <atom:link href="https://avoradigital.online/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical guides on Shopify, custom websites, speed and conversion.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:00:00 GMT</lastBuildDate>
+    <item>
+      <title>WooCommerce to Shopify migration checklist: data, redirects and what doesn't move</title>
+      <link>https://avoradigital.online/blog/woocommerce-to-shopify-migration</link>
+      <guid isPermaLink="true">https://avoradigital.online/blog/woocommerce-to-shopify-migration</guid>
+      <pubDate>Tue, 08 Dec 2026 09:00:00 GMT</pubDate>
+      <category>Shopify</category>
+      <description>A step-by-step WooCommerce to Shopify migration checklist: what Shopify's free tool imports, what it can't (orders, coupons, passwords, reviews), how to map URLs and keep your Google rankings.</description>
+    </item>
     <item>
       <title>Shopify product page checklist: what actually increases conversions</title>
       <link>https://avoradigital.online/blog/shopify-product-page-checklist</link>
