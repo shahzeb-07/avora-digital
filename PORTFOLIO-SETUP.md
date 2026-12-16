@@ -19,13 +19,10 @@ Script: `scripts/build-work.mjs`. Sirf wohi sites dikhti hain jin mein `portfoli
    Avora site > Site configuration > Build & deploy > Build hooks > Add build hook
    (naam: "portfolio"). URL copy karein.
 
-4. **Auto rebuild (do mein se ek ya dono)**
-   - **Foran (behtar):** har portfolio site > Site configuration > Notifications >
-     Deploy notifications > Add notification > Outgoing webhook >
-     Event: "Deploy succeeded" > URL: step 3 wala build hook.
-   - **Rozana (backup):** GitHub repo > Settings > Secrets and variables > Actions >
-     New secret `NETLIFY_BUILD_HOOK` = step 3 wala URL. `.github/workflows/rebuild-portfolio.yml`
-     roz subah 8:15 baje Avora site rebuild karega.
+4. **Auto rebuild:** har portfolio site > Site configuration > Notifications >
+   Deploy notifications > Add notification > Outgoing webhook >
+   Event: "Deploy succeeded" > URL: step 3 wala build hook.
+   (Rozana wala GitHub workflow Dec 2026 mein hata diya gaya. Avora site har merge par khud build hoti hai.)
 
 ## Har portfolio site ke liye
 
