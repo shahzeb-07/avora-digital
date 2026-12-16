@@ -184,6 +184,9 @@ function normalise(p) {
     stack: Array.isArray(p.stack) ? p.stack : [],
     highlights: Array.isArray(p.highlights) ? p.highlights : [],
     client: p.client || "",
+    industry: p.industry || "",
+    country: p.country || "",
+    hidden: Boolean(p.hidden),
     caseStudy: {
       overview: cs.overview || "",
       challenge: cs.challenge || "",
@@ -195,24 +198,43 @@ function normalise(p) {
   };
 }
 
+// A project gets its own case study page only when there is real case study
+// content. Client projects without it are shown as cards that link to the live site.
+const hasCaseStudy = (p) =>
+  Boolean(p.caseStudy.overview || p.caseStudy.challenge || p.caseStudy.solution || p.caseStudy.features.length);
+
+const domainOf = (url) => {
+  try { return new URL(url).hostname.replace(/^www\./, ""); } catch { return ""; }
+};
+
+const cardHref = (p, base = "") => (hasCaseStudy(p) ? caseUrl(p, base) : p.liveUrl);
+
 /* ---------------- rendering ---------------- */
 
 const caseUrl = (p, base = "") => `${base}case-studies/${p.slug}`;
 
 function media(p, href) {
-  const inner = p.image
-    ? `<img src="${esc(p.image)}" alt="${esc(p.imageAlt)}" width="1200" height="630" loading="lazy" decoding="async" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'work-item-fallback',textContent:'${esc(p.title.charAt(0)).replace(/'/g, "")}'}))">`
-    : `<span class="work-item-fallback" aria-hidden="true">${esc(p.title.charAt(0))}</span>`;
-  return `<a class="work-item-media" href="${href}" tabindex="-1" aria-hidden="true">${inner}</a>`;
+  const external = !hasCaseStudy(p);
+  const tile = `<span class="work-item-tile" aria-hidden="true">
+                <span class="work-item-tile-bar"><i></i><i></i><i></i><em>${esc(domainOf(p.liveUrl) || p.title)}</em></span>
+                <strong>${esc(p.title)}</strong>
+                <small>${esc([p.industry, p.country].filter(Boolean).join(" · ") || p.category)}</small>
+              </span>`;
+  const img = p.image
+    ? `<img src="${esc(p.image)}" alt="${esc(p.imageAlt)}" width="1200" height="630" loading="lazy" decoding="async" onerror="this.remove()">`
+    : "";
+  return `<a class="work-item-media" href="${esc(href)}" tabindex="-1" aria-hidden="true"${external ? ' target="_blank" rel="noopener"' : ""}>${tile}${img}</a>`;
 }
 
 function metaLine(p) {
   const when = p.deployedAt ? `Deployed ${formatDate(p.deployedAt)}` : p.year;
-  return [p.category, when].filter(Boolean).map(esc).join(" · ");
+  return [p.category, p.industry, p.country, when].filter(Boolean).map(esc).join(" · ");
 }
 
 function card(p, base = "") {
-  const href = caseUrl(p, base);
+  const href = cardHref(p, base);
+  const cs = hasCaseStudy(p);
+  const ext = cs ? "" : ' target="_blank" rel="noopener"';
   const tags = (p.highlights.length ? p.highlights : p.stack).slice(0, 4);
   return `
           <article class="work-item reveal" data-category="${esc(slugify(p.category))}">
@@ -222,12 +244,12 @@ function card(p, base = "") {
                 <span class="work-item-type work-type-${p.type}">${esc(TYPE_LABEL[p.type])}</span>
                 <span>${metaLine(p)}</span>
               </div>
-              <h3><a href="${href}">${esc(p.title)}</a></h3>
+              <h3><a href="${esc(href)}"${ext}>${esc(p.title)}</a></h3>
               <p>${esc(p.summary)}</p>
               ${tags.length ? `<ul class="work-item-tags">${tags.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}
               <div class="work-item-actions">
-                <a href="${href}" class="btn btn-small btn-accent">Case study <span>↗</span></a>
-                ${p.liveUrl ? `<a href="${esc(p.liveUrl)}" class="btn btn-small btn-outline" target="_blank" rel="noopener noreferrer">${p.type === "concept" ? "Live demo" : "Live site"} <span>↗</span></a>` : ""}
+                ${cs ? `<a href="${href}" class="btn btn-small btn-accent">Case study <span>↗</span></a>` : ""}
+                ${p.liveUrl ? `<a href="${esc(p.liveUrl)}" class="btn btn-small ${cs ? "btn-outline" : "btn-accent"}" target="_blank" rel="noopener">${p.type === "concept" ? "Live demo" : "Visit site"} <span>↗</span></a>` : ""}
               </div>
             </div>
           </article>`;
@@ -278,7 +300,8 @@ function workPage(projects, layout) {
         <div class="section-index reveal">WORK</div>
         <h1 class="reveal">Work that <span>ships.</span></h1>
         <p class="work-hero-lead reveal">
-          Websites, Shopify stores and software we have designed and built. Every project
+          Websites, Shopify stores and software for brands in the UK, the UAE and the US.
+          The client projects were built by our founder, Shahzeb Jan Gondal. Every project
           is labelled honestly: client work, our own products, or concept builds.
         </p>
         ${filters}
@@ -307,7 +330,7 @@ ${askCard()}
       itemListElement: projects.map((p, i) => ({
         "@type": "ListItem",
         position: i + 1,
-        url: `${SITE}/${caseUrl(p)}`,
+        url: hasCaseStudy(p) ? `${SITE}/${caseUrl(p)}` : p.liveUrl.split("?")[0],
         name: p.title,
       })),
     },
@@ -317,7 +340,7 @@ ${askCard()}
     base: "",
     title: "Work: Websites, Shopify Stores & Software | Avora Digital",
     description:
-      "Websites, Shopify stores and software designed and built by Avora Digital, with full case studies and live links.",
+      "Shopify stores, custom websites and software built for brands in the UK, the UAE and the US, with case studies and live links.",
     canonical: `${SITE}/work`,
     ogImage: `${SITE}/assets/og-default.jpg`,
     jsonld: jsonLd(ld),
@@ -485,6 +508,7 @@ async function updateSitemap(projects) {
   const entries =
     entry(`${SITE}/work`, today, "0.8") +
     projects
+      .filter(hasCaseStudy)
       .map((p) => entry(`${SITE}/${caseUrl(p)}`, (p.deployedAt || today).slice(0, 10), "0.6"))
       .join("");
   xml = xml.replace("</urlset>", `${entries}\n</urlset>`);
@@ -500,7 +524,7 @@ async function main() {
   const remote = await projectsFromNetlify();
 
   const bySlug = new Map();
-  for (const p of [...remote, ...manual].map(normalise).filter(Boolean)) {
+  for (const p of [...remote, ...manual].map(normalise).filter((p) => p && !p.hidden)) {
     if (bySlug.has(p.slug)) log(`Duplicate slug "${p.slug}": keeping the manual entry.`);
     bySlug.set(p.slug, p);
   }
@@ -518,15 +542,16 @@ async function main() {
   for (const f of await readdir(csDir)) if (f.endsWith(".html")) await unlink(path.join(csDir, f));
 
   await writeFile(path.join(ROOT, "work.html"), workPage(projects, layout));
-  for (const [i, p] of projects.entries()) {
-    const next = projects[(i + 1) % projects.length];
+  const withCs = projects.filter(hasCaseStudy);
+  for (const [i, p] of withCs.entries()) {
+    const next = withCs[(i + 1) % withCs.length];
     await writeFile(path.join(csDir, `${p.slug}.html`), caseStudyPage(p, next, layout));
   }
   await updateHomepage(projects);
   await updateSitemap(projects);
   await writeFile(path.join(ROOT, "data/projects.generated.json"), JSON.stringify(projects, null, 2));
 
-  log(`Built /work and ${projects.length} case stud${projects.length === 1 ? "y" : "ies"}: ${projects.map((p) => p.slug).join(", ")}`);
+  log(`Built /work with ${projects.length} projects and ${withCs.length} case stud${withCs.length === 1 ? "y" : "ies"}: ${withCs.map((p) => p.slug).join(", ")}`);
 }
 
 main().catch((err) => {

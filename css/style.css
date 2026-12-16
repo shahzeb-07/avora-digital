@@ -7233,3 +7233,42 @@ body.menu-open .site-header { z-index: 100000; }
 .post-prose th { color: var(--color-text); font-weight: 700; background: var(--color-surface); font-size: 14px; }
 .post-prose tbody tr:last-child td { border-bottom: 0; }
 .post-prose td:first-child { color: var(--color-text); font-weight: 600; white-space: nowrap; }
+
+/* ---------- Work: site tile (shown under the screenshot, and when there is none) ---------- */
+.work-item-media { position: relative; }
+.work-item-media img { position: absolute; inset: 0; }
+.work-item-tile {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 6px;
+  height: 100%;
+  padding: 52px 24px 22px;
+  position: relative;
+  background:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px) 0 0 / 28px 28px,
+    radial-gradient(circle at 85% 20%, rgba(199,240,0,.14), transparent 55%),
+    var(--color-surface-light);
+}
+.work-item-tile-bar {
+  position: absolute;
+  top: 14px; left: 14px; right: 14px;
+  display: flex; align-items: center; gap: 6px;
+  height: 26px; padding: 0 10px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: rgba(11,13,16,.55);
+}
+.work-item-tile-bar i { width: 7px; height: 7px; border-radius: 50%; background: var(--color-border-strong); }
+.work-item-tile-bar em {
+  margin-left: 6px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis;
+  font: 500 11px/1 "DM Sans", sans-serif; font-style: normal; color: var(--color-muted);
+}
+.work-item-tile strong {
+  font: 800 clamp(26px, 3.2vw, 34px)/1.05 "Manrope", sans-serif;
+  letter-spacing: -0.03em;
+  color: var(--color-text);
+}
+.work-item-tile small { font-size: 12px; color: var(--color-accent); letter-spacing: .04em; }
+.work-type-client { border-color: rgba(255,255,255,.35); }

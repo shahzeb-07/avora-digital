@@ -89,5 +89,380 @@
       ],
       "status": "Live as a concept demo. The brand and products are fictional."
     }
+  },
+  {
+    "slug": "mak-developers",
+    "title": "MAK Developers",
+    "type": "client",
+    "category": "Custom Website",
+    "industry": "Real Estate",
+    "country": "UAE",
+    "liveUrl": "https://makdevelopers.com/",
+    "summary": "Website for a Dubai real estate developer building design-led residential and commercial properties, with project pages and enquiry routes.",
+    "highlights": [
+      "Property projects",
+      "Enquiry forms",
+      "Dubai"
+    ],
+    "order": 10,
+    "featured": false,
+    "hidden": true
+  },
+  {
+    "slug": "of-nature",
+    "title": "Of Nature",
+    "type": "client",
+    "category": "Shopify Store",
+    "industry": "Skincare",
+    "country": "UK",
+    "liveUrl": "https://ofnature.co.uk/",
+    "summary": "Shopify store for a Welsh natural skincare brand that gives 40% of its profits to conservation projects.",
+    "highlights": [
+      "Natural skincare",
+      "Made in Wales",
+      "Shopify"
+    ],
+    "order": 11,
+    "featured": false,
+    "image": "/assets/work/of-nature.jpg",
+    "imageAlt": "Of Nature homepage"
+  },
+  {
+    "slug": "fab-skincare",
+    "title": "FAB Skincare",
+    "type": "client",
+    "category": "Shopify Store",
+    "industry": "Skincare",
+    "country": "UK",
+    "liveUrl": "https://www.fab-skincare.co.uk/",
+    "summary": "Shopify store for a Glasgow skincare brand founded by a skin therapist, with product reviews and a full checkout.",
+    "highlights": [
+      "Skincare",
+      "Glasgow",
+      "Shopify"
+    ],
+    "order": 12,
+    "featured": false,
+    "image": "/assets/work/fab-skincare.jpg",
+    "imageAlt": "FAB Skincare homepage"
+  },
+  {
+    "slug": "primisafe",
+    "title": "Primisafe",
+    "type": "client",
+    "category": "Custom Website",
+    "industry": "Security Technology",
+    "country": "UK",
+    "liveUrl": "https://primisafe.com/",
+    "summary": "Website for a London security software company: CCTV video management, AI analytics and ANPR, command centre and evidence software, plus training.",
+    "highlights": [
+      "Security software",
+      "Product pages",
+      "London"
+    ],
+    "order": 13,
+    "featured": false,
+    "image": "/assets/work/primisafe.jpg",
+    "imageAlt": "Primisafe homepage"
+  },
+  {
+    "slug": "darivo",
+    "title": "Darivo",
+    "type": "client",
+    "category": "Custom Website",
+    "industry": "Security Consultancy",
+    "country": "UK",
+    "liveUrl": "https://darivo.co.uk/",
+    "summary": "Website for a UK security, risk and crisis management consultancy offering investigations, surveillance and training.",
+    "highlights": [
+      "Risk consultancy",
+      "Service pages",
+      "UK"
+    ],
+    "order": 14,
+    "featured": false,
+    "image": "/assets/work/darivo.jpg",
+    "imageAlt": "Darivo homepage"
+  },
+  {
+    "slug": "exploitr",
+    "title": "Exploitr",
+    "type": "client",
+    "category": "Custom Website",
+    "industry": "Cybersecurity",
+    "country": "UK",
+    "liveUrl": "https://exploitr.com/",
+    "summary": "Website for a CREST-accredited penetration testing firm in South Wales, selling consultant-led testing at fixed prices.",
+    "highlights": [
+      "Penetration testing",
+      "Fixed pricing",
+      "CREST"
+    ],
+    "order": 15,
+    "featured": false,
+    "image": "/assets/work/exploitr.jpg",
+    "imageAlt": "Exploitr homepage"
+  },
+  {
+    "slug": "gated-metro",
+    "title": "Gated Metro",
+    "type": "client",
+    "category": "Custom Website",
+    "industry": "Security Services",
+    "country": "UK",
+    "liveUrl": "https://gatedmetro.co.uk/",
+    "summary": "Website for a Liverpool security firm covering manned guarding, CCTV monitoring, door supervision and key holding across the North West.",
+    "highlights": [
+      "Manned guarding",
+      "CCTV",
+      "Liverpool"
+    ],
+    "order": 16,
+    "featured": false,
+    "image": "/assets/work/gated-metro.jpg",
+    "imageAlt": "Gated Metro homepage"
+  },
+  {
+    "slug": "vigilante-security",
+    "title": "Vigilante Security",
+    "type": "client",
+    "category": "Custom Website",
+    "industry": "Security Services",
+    "country": "UK",
+    "liveUrl": "https://vigilante-security.co.uk/",
+    "summary": "Website for a London security company offering manned guarding, front of house reception, CCTV monitoring and key holding.",
+    "highlights": [
+      "Manned guarding",
+      "Reception",
+      "London"
+    ],
+    "order": 17,
+    "featured": false,
+    "image": "/assets/work/vigilante-security.jpg",
+    "imageAlt": "Vigilante Security homepage"
+  },
+  {
+    "slug": "first-secure",
+    "title": "First Secure",
+    "type": "client",
+    "category": "Custom Website",
+    "industry": "Security Services",
+    "country": "UK",
+    "liveUrl": "https://www.firstsecure.co.uk/",
+    "summary": "Website for a UK security services company.",
+    "highlights": [],
+    "order": 18,
+    "featured": false,
+    "hidden": true
+  },
+  {
+    "slug": "blackwood-security",
+    "title": "Blackwood Security",
+    "type": "client",
+    "category": "Custom Website",
+    "industry": "Security Services",
+    "country": "UK",
+    "liveUrl": "https://blackwoodsecurity.co.uk/",
+    "summary": "Website for a UK security company offering SIA-licensed guarding, event security, CCTV and close protection.",
+    "highlights": [
+      "SIA licensed",
+      "Event security",
+      "UK"
+    ],
+    "order": 19,
+    "featured": false,
+    "hidden": true,
+    "image": "/assets/work/blackwood-security.jpg",
+    "imageAlt": "Blackwood Security homepage"
+  },
+  {
+    "slug": "ayus-wellness",
+    "title": "Ayus Wellness",
+    "type": "client",
+    "category": "Shopify Store",
+    "industry": "Wellness",
+    "country": "UK",
+    "liveUrl": "https://ayuswellness.co.uk/",
+    "summary": "Shopify store for a UK wellness brand selling PEMF mats, water purifiers, copper and grounding products.",
+    "highlights": [
+      "Wellness",
+      "Product reviews",
+      "Shopify"
+    ],
+    "order": 20,
+    "featured": false,
+    "image": "/assets/work/ayus-wellness.jpg",
+    "imageAlt": "Ayus Wellness homepage"
+  },
+  {
+    "slug": "go-with-nature",
+    "title": "Go With Nature",
+    "type": "client",
+    "category": "Shopify Store",
+    "industry": "Skincare",
+    "country": "UK",
+    "liveUrl": "https://gowithnature.co.uk/",
+    "summary": "Shopify store for a UK brand of handmade natural remedies: creams, oils, bath and skin products.",
+    "highlights": [
+      "Handmade",
+      "Natural remedies",
+      "Shopify"
+    ],
+    "order": 21,
+    "featured": false,
+    "image": "/assets/work/go-with-nature.jpg",
+    "imageAlt": "Go With Nature homepage"
+  },
+  {
+    "slug": "ananda-wild",
+    "title": "Ananda Wild",
+    "type": "client",
+    "category": "Shopify Store",
+    "industry": "Fashion",
+    "country": "UK",
+    "liveUrl": "https://anandawild.com/",
+    "summary": "Shopify store for a boho clothing label designed in London: maxi and midi dresses, kimonos, skirts and jumpsuits.",
+    "highlights": [
+      "Fashion",
+      "Collections",
+      "Shopify"
+    ],
+    "order": 22,
+    "featured": false,
+    "image": "/assets/work/ananda-wild.jpg",
+    "imageAlt": "Ananda Wild homepage"
+  },
+  {
+    "slug": "dhenin",
+    "title": "Dhenin",
+    "type": "client",
+    "category": "Shopify Store",
+    "industry": "Activewear",
+    "country": "UK",
+    "liveUrl": "https://dheninofficial.com/",
+    "summary": "Shopify store for a women's activewear brand: sports bras, leggings, shorts and all-in-ones, selling to the UK and Australia.",
+    "highlights": [
+      "Activewear",
+      "UK and Australia",
+      "Shopify"
+    ],
+    "order": 23,
+    "featured": false,
+    "image": "/assets/work/dhenin.jpg",
+    "imageAlt": "Dhenin homepage"
+  },
+  {
+    "slug": "el-velvet",
+    "title": "El Vélvét",
+    "type": "client",
+    "category": "Shopify Store",
+    "industry": "Fashion",
+    "country": "UK",
+    "liveUrl": "https://elvelvet.com/",
+    "summary": "Shopify store for a London-designed velvet clothing label: tracksuits, jackets, tees and accessories for men, women and kids.",
+    "highlights": [
+      "Fashion",
+      "Men, women, kids",
+      "Shopify"
+    ],
+    "order": 24,
+    "featured": false,
+    "image": "/assets/work/el-velvet.jpg",
+    "imageAlt": "El Vélvét homepage"
+  },
+  {
+    "slug": "tuftbox",
+    "title": "Tuftbox",
+    "type": "client",
+    "category": "Shopify Store",
+    "industry": "Home & Crafts",
+    "country": "UK",
+    "liveUrl": "https://tuftbox.co.uk/",
+    "summary": "Shopify store for a UK rug tufting supplier: tufting guns, kits, yarn, fabric and glue.",
+    "highlights": [
+      "Craft supplies",
+      "Kits",
+      "Shopify"
+    ],
+    "order": 25,
+    "featured": false,
+    "image": "/assets/work/tuftbox.jpg",
+    "imageAlt": "Tuftbox homepage"
+  },
+  {
+    "slug": "welcome-to-bob",
+    "title": "Welcome To Bob",
+    "type": "client",
+    "category": "Shopify Store",
+    "industry": "Personal Care",
+    "country": "UK",
+    "liveUrl": "https://welcometobob.com/",
+    "summary": "Shopify store for a UK men's personal care brand built around refillable body wash, applicators and bars.",
+    "highlights": [
+      "Refillable",
+      "Made in the UK",
+      "Shopify"
+    ],
+    "order": 26,
+    "featured": false,
+    "image": "/assets/work/welcome-to-bob.jpg",
+    "imageAlt": "Welcome To Bob homepage"
+  },
+  {
+    "slug": "northern-gal",
+    "title": "Northern Gal",
+    "type": "client",
+    "category": "Shopify Store",
+    "industry": "Women's Fashion",
+    "country": "UK",
+    "liveUrl": "https://northerngal.co.uk/",
+    "summary": "Shopify store for a Manchester women's clothing and accessories brand.",
+    "highlights": [
+      "Women's fashion",
+      "Manchester",
+      "Shopify"
+    ],
+    "order": 27,
+    "featured": false,
+    "image": "/assets/work/northern-gal.jpg",
+    "imageAlt": "Northern Gal homepage"
+  },
+  {
+    "slug": "organic-gains",
+    "title": "Organic Gains",
+    "type": "client",
+    "category": "Shopify Store",
+    "industry": "Supplements",
+    "country": "UK",
+    "liveUrl": "https://organicgains.co.uk/",
+    "summary": "Shopify store for a Halifax supplements brand: creatine, collagen and vitamin gummies, powders and omega-3.",
+    "highlights": [
+      "Supplements",
+      "Gummies",
+      "Shopify"
+    ],
+    "order": 28,
+    "featured": false,
+    "image": "/assets/work/organic-gains.jpg",
+    "imageAlt": "Organic Gains homepage"
+  },
+  {
+    "slug": "gruns",
+    "title": "Grüns",
+    "type": "client",
+    "category": "Shopify Store",
+    "industry": "Nutrition",
+    "country": "USA",
+    "liveUrl": "https://gruns.co/",
+    "summary": "Shopify store design for a US daily nutrition brand selling vitamin, mineral and greens gummies.",
+    "highlights": [
+      "Store design",
+      "Nutrition",
+      "Shopify"
+    ],
+    "order": 29,
+    "featured": false,
+    "image": "/assets/work/gruns.jpg",
+    "imageAlt": "Grüns homepage"
   }
 ]
