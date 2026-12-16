@@ -290,8 +290,8 @@
     ],
     "order": 20,
     "featured": false,
-    "image": "https://ayuswellness.co.uk/cdn/shop/files/Longevity_Background_-_Desktop_fa0fdd62-7c19-4546-9206-e3cefd382366_1200x1200.webp?v=1734367830",
-    "imageAlt": "Ayus Wellness website"
+    "image": "/assets/work/ayus-wellness.jpg",
+    "imageAlt": "Ayus Wellness homepage"
   },
   {
     "slug": "go-with-nature",
@@ -308,7 +308,9 @@
       "Shopify"
     ],
     "order": 21,
-    "featured": false
+    "featured": false,
+    "image": "/assets/work/go-with-nature.jpg",
+    "imageAlt": "Go With Nature homepage"
   },
   {
     "slug": "ananda-wild",
@@ -326,8 +328,8 @@
     ],
     "order": 22,
     "featured": false,
-    "image": "https://anandawild.com/cdn/shop/files/OG_Banner_1200x1200.png?v=1756049171",
-    "imageAlt": "Ananda Wild website"
+    "image": "/assets/work/ananda-wild.jpg",
+    "imageAlt": "Ananda Wild homepage"
   },
   {
     "slug": "dhenin",
@@ -345,8 +347,8 @@
     ],
     "order": 23,
     "featured": false,
-    "image": "https://dheninofficial.com/cdn/shop/files/DHENIN_Launch2618924_d5c35319-bcbb-4833-8755-9cf0bbda584c.jpg?v=1790330492",
-    "imageAlt": "Dhenin website"
+    "image": "/assets/work/dhenin.jpg",
+    "imageAlt": "Dhenin homepage"
   },
   {
     "slug": "el-velvet",
@@ -364,8 +366,8 @@
     ],
     "order": 24,
     "featured": false,
-    "image": "https://elvelvet.com/cdn/shop/files/6_b340e234-cfbe-4fe3-90a5-b59eeeaf8bd2.png?crop=center&height=1200&v=1725927149&width=1200",
-    "imageAlt": "El Vélvét website"
+    "image": "/assets/work/el-velvet.jpg",
+    "imageAlt": "El Vélvét homepage"
   },
   {
     "slug": "tuftbox",
@@ -382,7 +384,9 @@
       "Shopify"
     ],
     "order": 25,
-    "featured": false
+    "featured": false,
+    "image": "/assets/work/tuftbox.jpg",
+    "imageAlt": "Tuftbox homepage"
   },
   {
     "slug": "welcome-to-bob",
@@ -400,8 +404,8 @@
     ],
     "order": 26,
     "featured": false,
-    "image": "https://welcometobob.com/cdn/shop/files/Website_share_image_copy2.jpg?v=1737647846",
-    "imageAlt": "Welcome To Bob website"
+    "image": "/assets/work/welcome-to-bob.jpg",
+    "imageAlt": "Welcome To Bob homepage"
   },
   {
     "slug": "northern-gal",
@@ -418,7 +422,9 @@
       "Shopify"
     ],
     "order": 27,
-    "featured": false
+    "featured": false,
+    "image": "/assets/work/northern-gal.jpg",
+    "imageAlt": "Northern Gal homepage"
   },
   {
     "slug": "organic-gains",
@@ -436,8 +442,8 @@
     ],
     "order": 28,
     "featured": false,
-    "image": "https://organicgains.co.uk/images/brand/og-cover.jpg",
-    "imageAlt": "Organic Gains website"
+    "image": "/assets/work/organic-gains.jpg",
+    "imageAlt": "Organic Gains homepage"
   },
   {
     "slug": "gruns",
@@ -447,15 +453,15 @@
     "industry": "Nutrition",
     "country": "USA",
     "liveUrl": "https://gruns.co/",
-    "summary": "Shopify store for a US daily nutrition brand selling vitamin, mineral and greens gummies.",
+    "summary": "Shopify store design for a US daily nutrition brand selling vitamin, mineral and greens gummies.",
     "highlights": [
+      "Store design",
       "Nutrition",
-      "Gummies",
       "Shopify"
     ],
     "order": 29,
     "featured": false,
-    "image": "https://gruns.co/cdn/shop/files/SocialShare.jpg?v=1730989824",
-    "imageAlt": "Grüns website"
+    "image": "/assets/work/gruns.jpg",
+    "imageAlt": "Grüns homepage"
   }
 ]
