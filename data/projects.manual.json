@@ -122,7 +122,9 @@
       "Shopify"
     ],
     "order": 11,
-    "featured": false
+    "featured": false,
+    "image": "/assets/work/of-nature.jpg",
+    "imageAlt": "Of Nature homepage"
   },
   {
     "slug": "fab-skincare",
@@ -140,8 +142,8 @@
     ],
     "order": 12,
     "featured": false,
-    "image": "https://www.fab-skincare.co.uk/cdn/shop/files/CCFF4617-5EF2-4A8B-82DD-ECEB729E6BF4.jpg?v=1723386464",
-    "imageAlt": "FAB Skincare website"
+    "image": "/assets/work/fab-skincare.jpg",
+    "imageAlt": "FAB Skincare homepage"
   },
   {
     "slug": "primisafe",
@@ -158,7 +160,9 @@
       "London"
     ],
     "order": 13,
-    "featured": false
+    "featured": false,
+    "image": "/assets/work/primisafe.jpg",
+    "imageAlt": "Primisafe homepage"
   },
   {
     "slug": "darivo",
@@ -175,7 +179,9 @@
       "UK"
     ],
     "order": 14,
-    "featured": false
+    "featured": false,
+    "image": "/assets/work/darivo.jpg",
+    "imageAlt": "Darivo homepage"
   },
   {
     "slug": "exploitr",
@@ -192,7 +198,9 @@
       "CREST"
     ],
     "order": 15,
-    "featured": false
+    "featured": false,
+    "image": "/assets/work/exploitr.jpg",
+    "imageAlt": "Exploitr homepage"
   },
   {
     "slug": "gated-metro",
@@ -210,8 +218,8 @@
     ],
     "order": 16,
     "featured": false,
-    "image": "https://gatedmetro.co.uk/wp-content/uploads/2024/05/gated__doorSupervisors__1024x576__01.webp",
-    "imageAlt": "Gated Metro website"
+    "image": "/assets/work/gated-metro.jpg",
+    "imageAlt": "Gated Metro homepage"
   },
   {
     "slug": "vigilante-security",
@@ -229,8 +237,8 @@
     ],
     "order": 17,
     "featured": false,
-    "image": "https://vigilante-security.co.uk/images/vigilante-social.jpg",
-    "imageAlt": "Vigilante Security website"
+    "image": "/assets/work/vigilante-security.jpg",
+    "imageAlt": "Vigilante Security homepage"
   },
   {
     "slug": "first-secure",
@@ -262,7 +270,9 @@
     ],
     "order": 19,
     "featured": false,
-    "hidden": true
+    "hidden": true,
+    "image": "/assets/work/blackwood-security.jpg",
+    "imageAlt": "Blackwood Security homepage"
   },
   {
     "slug": "ayus-wellness",
