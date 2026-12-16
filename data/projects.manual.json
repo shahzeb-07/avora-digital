@@ -105,7 +105,8 @@
       "Dubai"
     ],
     "order": 10,
-    "featured": false
+    "featured": false,
+    "hidden": true
   },
   {
     "slug": "of-nature",

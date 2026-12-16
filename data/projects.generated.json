@@ -103,39 +103,6 @@
     }
   },
   {
-    "slug": "mak-developers",
-    "title": "MAK Developers",
-    "type": "client",
-    "category": "Custom Website",
-    "year": "",
-    "deployedAt": "",
-    "summary": "Website for a Dubai real estate developer building design-led residential and commercial properties, with project pages and enquiry routes.",
-    "liveUrl": "https://makdevelopers.com/",
-    "image": "",
-    "imageAlt": "MAK Developers preview",
-    "featured": false,
-    "order": 10,
-    "role": [],
-    "stack": [],
-    "highlights": [
-      "Property projects",
-      "Enquiry forms",
-      "Dubai"
-    ],
-    "client": "",
-    "industry": "Real Estate",
-    "country": "UAE",
-    "hidden": false,
-    "caseStudy": {
-      "overview": "",
-      "challenge": "",
-      "solution": "",
-      "features": [],
-      "results": [],
-      "status": ""
-    }
-  },
-  {
     "slug": "of-nature",
     "title": "Of Nature",
     "type": "client",
