@@ -114,7 +114,7 @@ Your choice of who builds the store matters more than which plan you choose.
 
 **Custom features.** Anything beyond what a theme does, such as a product finder, a custom bundle builder or an integration with your own systems, is quoted separately by most agencies.
 
-For a concrete reference, our own [Shopify packages](/pricing) start at $129.99 for a lean launch, and the page shows prices in USD, GBP, EUR, AED, SAR and PKR. Whoever you hire, ask the questions in our guide to [what to ask before hiring a web agency](/blog/questions-to-ask-before-hiring-a-web-agency) before you sign.
+For a concrete reference, our own [Shopify packages](/pricing) start at $349 for a ready-to-sell store, and the page shows prices in USD, GBP, EUR, AED, SAR and PKR. Whoever you hire, ask the questions in our guide to [what to ask before hiring a web agency](/blog/questions-to-ask-before-hiring-a-web-agency) before you sign.
 
 ## Three first-year budgets you can copy
 
