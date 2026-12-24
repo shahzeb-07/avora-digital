@@ -21,6 +21,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
+  <url>
+    <loc>https://avoradigital.online/work-with-us</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
 
   <url>
     <loc>https://avoradigital.online/about</loc>
@@ -53,21 +59,21 @@
 
   <url>
     <loc>https://avoradigital.online/work</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://avoradigital.online/case-studies/fiscora</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
     <loc>https://avoradigital.online/case-studies/peony</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

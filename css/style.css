@@ -7317,3 +7317,14 @@ body.menu-open .site-header { z-index: 100000; }
   .solutions-block { margin-top: 56px; }
 }
 .note .price-value, .note .currency-symbol { font: inherit; font-size: inherit; color: var(--color-text); font-weight: 700; letter-spacing: 0; }
+
+/* ---------- Work with us ---------- */
+.wwu-hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
+.wwu-rates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--grid-gap); margin-bottom: 40px; }
+.wwu-rates article { padding: 32px; border: 1px solid var(--color-border); border-radius: var(--radius-lg); background: var(--color-bg); }
+.wwu-rate { display: block; margin-bottom: 18px; color: var(--color-accent); font: 800 64px/1 var(--font-heading); letter-spacing: -0.04em; }
+.wwu-rates h3 { margin-bottom: 8px; font: 800 22px/1.2 var(--font-heading); }
+.wwu-rates p { color: var(--color-muted); font-size: 15px; }
+.wwu-terms { margin: 40px 0 30px; }
+#developers .packages { margin-bottom: 0; }
+@media (max-width: 900px) { .wwu-rates { grid-template-columns: 1fr; } .wwu-rate { font-size: 52px; } }
