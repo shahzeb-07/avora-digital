@@ -478,7 +478,8 @@ document.addEventListener("DOMContentLoaded", () => {
       shopify: "Shopify Development",
       "custom-web": "Custom Web Development",
       growth: "Optimization & Care",
-      saas: "Custom Dashboard / SaaS",
+      saas: "Business Software / SaaS",
+      software: "Business Software / SaaS",
     };
 
     const packageMap = {
@@ -493,8 +494,26 @@ document.addEventListener("DOMContentLoaded", () => {
     const tierMap = {
       essential: "Essential",
       professional: "Professional",
+      starter: "Starter",
+      growth: "Growth",
+      business: "Business",
       signature: "Signature",
+      module: "Module",
+      "business-system": "Business System",
+      "custom-platform": "Custom Platform",
     };
+
+    const solutionMap = {
+      inventory: "Inventory Management",
+      billing: "Billing & Invoicing",
+      pos: "POS (Point of Sale)",
+      clinic: "Clinic Management",
+      salon: "Salon & Spa",
+      restaurant: "Restaurant & Café",
+      academy: "School & Academy",
+      crm: "Real Estate & Sales CRM",
+    };
+    const selectedSolution = solutionMap[params.get("solution")];
 
     const selectedService = serviceMap[params.get("service")];
     const selectedPackage = packageMap[params.get("package")];
@@ -510,6 +529,10 @@ document.addEventListener("DOMContentLoaded", () => {
     // same way the combined packages below are.
     if (selectedTier && selectedService && message && !message.value) {
       message.value = `I'm interested in the ${selectedTier} tier for ${selectedService}. Please share the next steps and a tailored quote.`;
+    }
+
+    if (selectedSolution && message && !message.value) {
+      message.value = `I'm interested in ${selectedSolution} software for my business.\n\nMy business: \nWhat I use today (register, Excel, another app): \nNumber of branches / users: `;
     }
 
     if (params.get("intent") === "audit" && message && !message.value) {
@@ -802,7 +825,7 @@ document.addEventListener("DOMContentLoaded", () => {
     EUR: { symbol: "€", locale: "en-IE" },
     AED: { symbol: "AED\u00a0", locale: "en-US" },
     SAR: { symbol: "SAR\u00a0", locale: "en-US" },
-    PKR: { symbol: "₨", locale: "en-PK" },
+    PKR: { symbol: "Rs\u00a0", locale: "en-PK" },
   };
 
   /* First visit: pick a currency from the visitor's time zone.
@@ -861,6 +884,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
     currencySymbols.forEach((symbolElement) => {
       symbolElement.textContent = currency.symbol;
+    });
+
+    document.querySelectorAll("[data-pkr-note]").forEach((note) => {
+      note.hidden = currentCurrency !== "PKR";
     });
 
     currencyButtons.forEach((button) => {
@@ -932,6 +959,8 @@ document.addEventListener("DOMContentLoaded", () => {
       const usd = Number(priceElement.dataset.usd);
       if (!Number.isFinite(usd)) return;
       FX_CODES.forEach((code) => {
+        // PKR can be a fixed local price (data-pkr-fixed): keep it as set in the HTML.
+        if (code === "PKR" && priceElement.hasAttribute("data-pkr-fixed")) return;
         priceElement.dataset[code.toLowerCase()] = roundPrice(usd * Number(rates[code]), code);
       });
     });
